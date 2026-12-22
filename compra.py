@@ -1,6 +1,6 @@
 productos = [
     {"nombre": "Cuaderno", "precio": 5000, "cantidad": 2},
-    {"nombre": "Lápiz", ñ"precio": 2000, "cantidad": 3}
+    {"nombre": "Lápiz", "precio": 2000, "cantidad": 3}
 ]
 
 
@@ -8,7 +8,15 @@ def calcular_subtotal(precio, cantidad):
     return precio * cantidad
 
 
+def formato_pesos(valor):
+    return "$" + format(valor, ",").replace(",", ".")
+
+
 total = 0
+
+print("================================")
+print("       PROGRAMA DE COMPRAS")
+print("================================")
 
 for producto in productos:
     precio = producto["precio"]
@@ -19,7 +27,14 @@ for producto in productos:
         continue
 
     subtotal = calcular_subtotal(precio, cantidad)
-    print(producto["nombre"], subtotal)
+
+    print("Producto:", producto["nombre"])
+    print("Precio:", formato_pesos(precio))
+    print("Cantidad:", cantidad)
+    print("Subtotal:", formato_pesos(subtotal))
+    print("--------------------------------")
+
     total += subtotal
 
-print("Total de compra:", total)
+print("TOTAL DE LA COMPRA:", formato_pesos(total))
+print("================================")
