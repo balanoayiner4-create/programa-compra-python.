@@ -75,4 +75,25 @@ Esto sucede porque la cantidad debe ser un número entero mayor que cero.
 
 9. Conclusión
 
+
+10. Instrucciones de ejecución
+
+Requisitos:
+- Tener Python instalado en el computador.
+- Tener descargado el proyecto.
+
+Pasos para ejecutar:
+1. Abrir la carpeta del proyecto en Visual Studio Code.
+2. Abrir la terminal.
+3. Escribir el siguiente comando:
+
+python compra.py
+
+4. Presionar Enter para ejecutar el programa.
+
+11. Autor
+
+Estudiante: Yiner Junior Balanoa Arrieta.
+
+Proyecto académico desarrollado para la asignatura Lógica de Programación.
 Con este ejercicio se aplicaron listas, funciones, ciclos, condicionales, validaciones y acumuladores en Python para resolver el cálculo del valor de una compra.
